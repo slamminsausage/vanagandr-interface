@@ -1,0 +1,14 @@
+{
+  "name": "@vanagandr/worker",
+  "version": "0.1.0",
+  "private": true,
+  "type": "module",
+  "scripts": {
+    "dev": "wrangler dev",
+    "deploy": "wrangler deploy"
+  },
+  "devDependencies": {
+    "wrangler": "^3.57.0",
+    "itty-router": "^4.0.23"
+  }
+}
